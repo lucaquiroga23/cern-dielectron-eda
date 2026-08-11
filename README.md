@@ -28,7 +28,7 @@ Python, Pandas, NumPy, Matplotlib, SciPy, Google Colab.
 
 Things I'd like to try next
 Zoom in and fit the J/ψ peak separately, with finer binning.
-Try a Breit-Wigner fit and a Gaussian for the Z peak, since that's the physically correct shape.
+Try a Breit-Wigner fit and a Gaussian for the Z peak.
 Check the electron charge pairs (Q1, Q2) — physically most pairs should have opposite charge, so it'd be a good sanity check on the data.
 
 Luca — Physics student (Licenciatura en Física), Universidad Nacional de Mar del Plata.
